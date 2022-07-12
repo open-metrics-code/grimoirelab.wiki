@@ -85,7 +85,7 @@ $ python3 setup.py develop
 ```
 You could check if perceval-gitee was intalled seccessfully by `pip3 list`:
 ```
-grimoire-elk-gitee  0.1.0     /root/repos_grimoirelab/grimoirelab-elk-gitee
+grimoire-elk-gitee  0.1.0     /root/repos/grimoirelab-elk-gitee
 ```
 
 
