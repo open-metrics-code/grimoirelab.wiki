@@ -25,7 +25,7 @@ If you haven't installed docker-compose, it is time to do it before next step(ht
 
 ```
 $ cd /root
-$ git clone https://github.com/grimoirelab-gitee/grimoirelab.git
+$ git clone https://github.com/open-metrics-code/grimoirelab.git
 $ cd grimoirelab/docker-compose
 $ docker-compose -f docker-compose-elk-gitee.yml up -d
 ```
@@ -42,7 +42,7 @@ $ mysql -u root -proot -e 'SHOW DATABASES;'
 ### 2b. Run docker-compose(opensearch):
 ```
 $ cd /root
-$ git clone https://github.com/grimoirelab-gitee/grimoirelab.git
+$ git clone https://github.com/open-metrics-code/grimoirelab.git
 $ cd grimoirelab/docker-compose
 $ docker-compose -f docker-compose-opensearch-gitee.yml up -d
 ```
@@ -67,7 +67,7 @@ $ source ~/ivenv/bin/activate
 2. **Install perceval-gitee:**
 ```
 $ cd /root/repos
-$ git clone https://github.com/grimoirelab-gitee/grimoirelab-perceval-gitee.git
+$ git clone https://github.com/chaoss/grimoirelab-perceval-gitee.git
 $ cd grimoirelab-perceval-gitee
 $ python3 setup.py develop
 ```
@@ -79,7 +79,7 @@ perceval-gitee      0.1.0     /root/repos/grimoirelab-perceval-gitee
 4. **Install grimoire-elk-gitee:**
 ```
 $ cd /root/repos
-$ git clone https://github.com/grimoirelab-gitee/grimoirelab-elk-gitee.git
+$ git clone https://github.com/chaoss/grimoirelab-elk-gitee.git
 $ cd grimoirelab-elk-gitee
 $ python3 setup.py develop
 ```
