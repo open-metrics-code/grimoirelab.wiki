@@ -67,7 +67,7 @@ $ source ~/ivenv/bin/activate
 2. **Install perceval-gitee:**
 ```
 $ cd /root/repos
-$ git clone https://github.com/chaoss/grimoirelab-perceval-gitee.git
+$ git clone https://github.com/open-metrics-code/grimoirelab-perceval-gitee.git
 $ cd grimoirelab-perceval-gitee
 $ python3 setup.py develop
 ```
@@ -79,7 +79,7 @@ perceval-gitee      0.1.0     /root/repos/grimoirelab-perceval-gitee
 4. **Install grimoire-elk-gitee:**
 ```
 $ cd /root/repos
-$ git clone https://github.com/chaoss/grimoirelab-elk-gitee.git
+$ git clone https://github.com/open-metrics-code/grimoirelab-elk-gitee.git
 $ cd grimoirelab-elk-gitee
 $ python3 setup.py develop
 ```
