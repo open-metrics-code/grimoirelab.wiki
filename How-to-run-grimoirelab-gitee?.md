@@ -46,6 +46,14 @@ $ git clone https://github.com/open-metrics-code/grimoirelab.git
 $ cd grimoirelab/docker-compose
 $ docker-compose -f docker-compose-opensearch-gitee.yml up -d
 ```
+### 2c. Run docker-compose(mariadb&hatstall):
+If you have already finished opensearch local installation, you could also run mariadb&hatstall docker only.
+```
+$ cd /root
+$ git clone https://github.com/open-metrics-code/grimoirelab.git
+$ cd grimoirelab/docker-compose
+$ docker-compose -f docker-compose-mariadb-hatstall.yml up -d
+```
 ### 3. Build source code([reference](https://github.com/chaoss/grimoirelab/tree/master/utils))
 **Build all modules by the latest release of GrimoireLab:**
 ```
