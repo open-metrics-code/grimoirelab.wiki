@@ -84,6 +84,21 @@ You could check if perceval-gitee was intalled seccessfully by `pip3 list`:
 perceval-gitee      0.1.0     /root/repos/grimoirelab-perceval-gitee
 ```
 
+3. **Replace grimoire-elk with new one**:
+_(to support backend plugin solution, you can find related discussion [here](https://github.com/chaoss/grimoirelab-elk/issues/835))_
+```
+$ pip3 uninstall grimoire-elk
+$ rm -rf /root/repos/grimoire-elk
+$ cd /root/repos
+$ git clone https://github.com/open-metrics-code/grimoirelab-elk.git
+$ cd grimoirelab-elk
+$ python3 setup.py develop
+```
+You could check if grimoire-elk was intalled seccessfully by `pip3 list`:
+```
+grimoire-elk        0.86.0    /root/repos_grimoirelab/grimoireelk
+```
+
 4. **Install grimoire-elk-gitee:**
 ```
 $ cd /root/repos
