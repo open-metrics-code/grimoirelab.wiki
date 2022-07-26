@@ -18,8 +18,9 @@ By this option, ElasticSearch, Kibiter and MariaDB would be installed by docker-
 
 * option 1: `sysctl -w vm.max_map_count=262144` that is only valid for current session.
 * option 2: update `vm.max_map_count` setting in `/etc/sysctl.conf`.
-
-### 2a. Run docker-compose([reference](https://github.com/chaoss/grimoirelab/blob/master/docker-compose/README.md)):
+### 2. Run docker-compose
+Please choose one docker-compose according to your actual situation.
+### 2a. Run docker-compose(ElasticSearch & MariaDB & Hatstall[reference](https://github.com/chaoss/grimoirelab/blob/master/docker-compose/README.md)):
 
 If you haven't installed docker-compose, it is time to do it before next step(https://docs.docker.com/compose/install/)  
 
@@ -39,15 +40,15 @@ You can check if MariaDB was up by:
 $ docker exec -it docker-compose_mariadb_1 bash
 $ mysql -u root -proot -e 'SHOW DATABASES;'
 ```
-### 2b. Run docker-compose(opensearch):
+### 2b. Run docker-compose(Opensearch & MariaDB & Hatstall):
 ```
 $ cd /root
 $ git clone https://github.com/open-metrics-code/grimoirelab.git
 $ cd grimoirelab/docker-compose
 $ docker-compose -f docker-compose-opensearch-gitee.yml up -d
 ```
-### 2c. Run docker-compose(mariadb&hatstall):
-If you have already finished opensearch local installation, you could also run mariadb&hatstall docker only.
+### 2c. Run docker-compose(MariaDB & Hatstall):
+If you have already finished OpenSearch or ElasticSearch local installation, you could also run mariadb&hatstall docker only.
 ```
 $ cd /root
 $ git clone https://github.com/open-metrics-code/grimoirelab.git
@@ -83,34 +84,6 @@ You could check if perceval-gitee was intalled seccessfully by `pip3 list`:
 ```
 perceval-gitee      0.1.0     /root/repos/grimoirelab-perceval-gitee
 ```
-
-3. **Replace grimoire-elk with new one**:
-_(to support backend plugin solution, you can find related discussion [here](https://github.com/chaoss/grimoirelab-elk/issues/835))_
-```
-$ pip3 uninstall grimoire-elk
-$ rm -rf /root/repos/grimoire-elk
-$ cd /root/repos
-$ git clone https://github.com/open-metrics-code/grimoirelab-elk.git
-$ cd grimoirelab-elk
-$ python3 setup.py develop
-```
-You could check if grimoire-elk was intalled seccessfully by `pip3 list`:
-```
-grimoire-elk        0.86.0    /root/repos_grimoirelab/grimoireelk
-```
-
-4. **Install grimoire-elk-gitee:**
-```
-$ cd /root/repos
-$ git clone https://github.com/open-metrics-code/grimoirelab-elk-gitee.git
-$ cd grimoirelab-elk-gitee
-$ python3 setup.py develop
-```
-You could check if perceval-gitee was intalled seccessfully by `pip3 list`:
-```
-grimoire-elk-gitee  0.1.0     /root/repos/grimoirelab-elk-gitee
-```
-
 
 ### 5. Run Grimoirelab
 _Tips: you need to configure your projects file and setup-gitee.cfg file before running it._ 
