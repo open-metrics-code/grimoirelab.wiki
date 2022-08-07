@@ -97,6 +97,19 @@ You could check if perceval-gitee was intalled seccessfully by `pip3 list`:
 grimoire-elk-gitee  0.1.0     /root/repos_grimoirelab/grimoirelab-elk-gitee
 ```
 
+4. **Replace grimoire-elk with new one**:
+_(to support backend plugin solution, you can find related discussion [here](https://github.com/chaoss/grimoirelab-elk/issues/835))_
+```
+$ pip3 uninstall grimoire-elk
+$ rm -rf /root/repos/grimoire-elk
+$ cd /root/repos/grimoireelk
+$ python3 setup.py develop
+```
+You could check if grimoire-elk was intalled seccessfully by `pip3 list`:
+```
+grimoire-elk        0.86.0    /root/repos_grimoirelab/grimoireelk
+```
+
 ### 5. Run Grimoirelab
 _Tips: you need to configure your projects file and setup-gitee.cfg file before running it._ 
 ```
