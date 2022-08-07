@@ -116,3 +116,11 @@ _Tips: you need to configure your projects file and setup-gitee.cfg file before 
 $ cd /root/grimoirelab/default-grimoirelab-settings/
 $ sirmordred -c setup-gitee.cfg
 ```
+
+### 6. How to debug for Grimoirelab-gitee
+```
+$ cd /root/repos-new/sirmordred/sirmordred/utils/
+$ python micro.py --enrich --debug --cfg ./setup.cfg --backends gitee:repo  --logs-dir 
+```
+ micro.py is the entrance of sirmordred. You could change `--enrich` to `--raw `to run the collection phases.
+You could also change `gitee:repo` to `gitee:issue` or `gitee:pull` to fetch data from issues or prs.
