@@ -76,13 +76,25 @@ $ source ~/ivenv/bin/activate
 2. **Install perceval-gitee:**
 ```
 $ cd /root/repos
-$ git clone https://github.com/open-metrics-code/grimoirelab-perceval-gitee.git
+$ git clone https://github.com/chaoss/grimoirelab-perceval-gitee.git
 $ cd grimoirelab-perceval-gitee
 $ python3 setup.py develop
 ```
 You could check if perceval-gitee was intalled seccessfully by `pip3 list`:
 ```
 perceval-gitee      0.1.0     /root/repos/grimoirelab-perceval-gitee
+```
+
+3. **Install grimoire-elk-gitee:**
+```
+$ cd /root/repos
+$ git clone https://github.com/chaoss/grimoirelab-elk-gitee.git
+$ cd grimoirelab-elk-gitee
+$ python3 setup.py develop
+```
+You could check if perceval-gitee was intalled seccessfully by `pip3 list`:
+```
+grimoire-elk-gitee  0.1.0     /root/repos_grimoirelab/grimoirelab-elk-gitee
 ```
 
 ### 5. Run Grimoirelab
