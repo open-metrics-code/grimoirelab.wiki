@@ -118,9 +118,36 @@ $ sirmordred -c setup-gitee.cfg
 ```
 
 ### 6. How to debug for Grimoirelab-gitee
+Python file micro.py is the entrance of sirmordred. You could change `--enrich` to `--raw `to run the collection phases.
+
+You could also change `gitee:repo` to `gitee:issue` or `gitee:pull` to fetch data from issues or prs.
 ```
 $ cd /root/repos-new/sirmordred/sirmordred/utils/
 $ python micro.py --enrich --debug --cfg ./setup.cfg --backends gitee:repo  --logs-dir 
 ```
- micro.py is the entrance of sirmordred. You could change `--enrich` to `--raw `to run the collection phases.
-You could also change `gitee:repo` to `gitee:issue` or `gitee:pull` to fetch data from issues or prs.
+If you use vscode to debug the code, following is an example for .vscode/launch.json.
+```
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Current File",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "cwd": "${fileDirname}",
+            "args": [
+                "--enrich",
+                "--debug",
+                "--cfg",
+                "/root/grimoirelab/default-grimoirelab-settings/setup-gitee.cfg",
+                "--backends",
+                "gitee:repo",
+                "--logs-dir",
+                "logs"]
+        }
+    ]
+}
+```
