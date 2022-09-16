@@ -58,7 +58,7 @@ $ docker-compose -f docker-compose-mariadb-hatstall.yml up -d
 ### 3. Build source code([reference](https://github.com/chaoss/grimoirelab/tree/master/utils))
 **Build all modules by the latest release of GrimoireLab:**
 ```
-$ cd ~/repos/grimoirelab/utils
+$ cd ~/grimoirelab/utils
 $ ./build_grimoirelab -l debug --logfile /root/tmp/log --build --install --check \
   --relfile ../releases/latest --reposdir /root/repos \
  --install_venv /root/ivenv
